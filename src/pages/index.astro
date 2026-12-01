@@ -4,14 +4,15 @@ import Navbar from "../components/Navbar.astro";
 import Footer from "../components/Footer.astro"
 import "../styles/global.css";
 import PageHead from "../components/PageHead.astro"
+import DonateBtn from "../components/DonateBtn.astro"
 ---
 
 <html lang="en">
   <PageHead>
-    <title>Botonauts - FTC Robotics Team</title>
+    <title>Botonauts - FTC Team 28578</title>
     <meta
       name="description"
-      content="Botonauts is a UK FIRST Tech Challenge robotics team. Meet our team, explore our robots, and follow our FTC journey."
+      content="Botonauts is a UK FIRST Tech Challenge robotics team. Meet our team, explore our robot, and follow our FTC journey."
     />
     <link rel="canonical" href="https://botonauts.uk/" />
   </PageHead>
@@ -133,22 +134,17 @@ import PageHead from "../components/PageHead.astro"
         class="bg-linear-to-br bg-white px-6 py-20 h-full sm:px-12 lg:px-20"
       >
         <div class="mx-auto grid w-full max-w-7xl gap-12 md:grid-cols-2">
-          <div>
-            <h2
+          <h2
               class="text-4xl pb-8 sm:text-5xl lg:text-6xl font-bold font-mono uppercase"
             >
               Fundraising
-            </h2>
+          </h2>
+          <div class="flex flex-col items-start gap-7">
             <p class="text-lg sm:text-xl font-normal leading-relaxed">
               This year, St John's are running two FTC teams! Please help us fund our robots and transportation, so that we can go one better this time and become National Champions!
             </p>
-          </div>
-          <div
-            class="gfm-embed"
-            data-url="https://www.gofundme.com/f/botonauts-fundraiser-20262027/widget/medium?attribution_id=sl%3Ad0d88c32-28d4-457b-8d9a-847396de3a03"
-          >
-          </div><script defer src="https://www.gofundme.com/static/js/embed.js"
-          ></script>
+            <DonateBtn />
+          </div>      
         </div>
       </section>
 
